@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "RTL AI Fixer",
+  "version": "1.0.0",
+  "description": "Fix Persian RTL text in AI chat interfaces",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://claude.ai/*",
+        "*://chat.openai.com/*"
+      ],
+      "js": ["style-engine.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
